@@ -1,0 +1,42 @@
+### GET request to example server
+
+#GET http://localhost:8080/books
+
+#GET http://localhost:8080/books/4
+
+#POST http://localhost:8080/books
+#Content-Type: application/json
+#
+#{
+#  "title": "Prova",
+#  "author": "David",
+#  "isbn": "0789154324135",
+#  "publishedDate": "2025-10-29",
+#  "genre": "NOVEL"
+#}
+
+#GET http://localhost:8080/books/22
+
+#PUT http://localhost:8080/books/22
+#Content-Type: application/json
+#
+#{
+#  "title": "Prova ACTUALITZADA",
+#  "author": "David",
+#  "isbn": "0789154324135",
+#  "publishedDate": "2025-10-29",
+#  "genre": "NOVEL"
+#}
+
+#DELETE http://localhost:8080/books/21
+#Content-Type: application/json
+
+#
+#GET http://localhost:8080/books
+
+
+
+
+
+
+###
